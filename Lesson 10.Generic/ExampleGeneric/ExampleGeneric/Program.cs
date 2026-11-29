@@ -1,12 +1,13 @@
 ﻿// See https://aka.ms/new-console-template for more information
 
-using System.Collections;
+//using System.Collections;
+using ExampleGeneric;
 using System.Text;
 
 Console.InputEncoding = Encoding.UTF8;
 Console.OutputEncoding = Encoding.UTF8;
 
-
+/*
 Console.WriteLine("-- Object і його використання --");
 
 int a = 12;
@@ -35,3 +36,11 @@ foreach(var val in items)
 {
     Console.WriteLine("val = " + val);
 }
+*/
+
+Console.WriteLine("-- Тест Swap --");
+
+MySwap<int> swap = new MySwap<int>(23, 78);
+Console.WriteLine(swap);
+swap.Swap();
+Console.WriteLine(swap);
